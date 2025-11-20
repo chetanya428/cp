@@ -1,7 +1,4 @@
-def s(n):
-    if n == 0:
-        return 0
-    return n + s(n-1)
+def info(n, a, p):
+    print(n, a, p)
 
-n = int(input())
-print(s(n))
+info(n="Ravi", a=22, p="Dev")

@@ -1,8 +1,8 @@
-def p(n):
-    if n == 0:
-        return
-    p(n-1)
-    print(n, end=" ")
+def sq(x):
+    return x*x
 
-n = int(input())
-p(n)
+def py(a, b):
+    return sq(a) + sq(b)
+
+c = py(3, 4)
+print(c)

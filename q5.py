@@ -1,7 +1,9 @@
-def fib(n):
-    if n <= 1:
-        return n
-    return fib(n-1) + fib(n-2)
+name = "Suyash"
 
-n = int(input())
-print(fib(n))
+def t():
+    print(name)
+    lang = "Python"
+    print(lang)
+
+t()
+print(name)

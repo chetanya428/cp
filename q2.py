@@ -1,7 +1,4 @@
-def f(n):
-    if n <= 1:
-        return 1
-    return n * f(n-1)
+def intro(n, a, p="Student"):
+    print(n, a, p)
 
-n = int(input())
-print(f(n))
+intro("Aman", 20)
